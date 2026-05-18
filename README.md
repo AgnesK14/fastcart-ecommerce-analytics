@@ -2,6 +2,9 @@
 
 <Excel-based operational dashboard for order fulfillment monitoring, warehouse performance analysis, and customer retention insights.
 
+## 📁 Struktur File
+
+```bash
 fastcart-ecommerce-analytics/
 │
 ├── README.md
@@ -19,3 +22,4 @@ fastcart-ecommerce-analytics/
 │
 └── dashboard/
     └── screenshots/
+```
